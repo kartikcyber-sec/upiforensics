@@ -60,5 +60,4 @@ Dashboard tab **Report to 1930 (review)** (module `complaint.py`). The tool NEVE
 
 Why not automatic? Flags are leads and can be false positives, a wrong report can put an innocent person's funds on hold,
 the CFCFRMS API is provided only to onboarded institutions (banks, financial intermediaries, police) by I4C/MHA, and the
-complaint should come from the victim or an authorised investigator. `MockReporter` only simulates a submission for demos;
-`NCRPReporter` is an intentionally empty placeholder.
+complaint should come from the victim or an authorised investigator.
